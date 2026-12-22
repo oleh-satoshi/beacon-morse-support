@@ -16,3 +16,9 @@ Beacon teaches International Morse on iPhone. No account is required.
 Plus includes a daily exchange. The core course is free. Use Restore Purchases in Settings with the original Apple Account. [Manage or cancel a subscription](https://support.apple.com/118428) through Apple. [Apple standard terms of use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
 
 [Privacy policy](PRIVACY.md)
+
+## World Top 100 and duels
+
+[Play in your browser](https://beacon.threeprairie.com/) or open Champions → World. Tap for 35–199 ms for a dot and hold for at least 200 ms for a dash. Wait 35–199 ms inside a letter and 200–499 ms between letters. Your first touch starts the clock. The final release stops it.
+
+Finish today's word to unlock Challenge a friend. Share the generated link with one person. The first other player to finish gets the second slot. Use the same link to check the result for 24 hours. The leaderboard changes at midnight UTC. A challenge for yesterday's word can still be played until it expires but does not count for today's leaderboard. Only your best daily time counts. Internet features are free.
